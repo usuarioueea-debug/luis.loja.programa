@@ -222,3 +222,12 @@ a {
   color: var(--muted);
 }
 
+@media (max-width: 900px){
+  .site-header{
+    flex-direction: colum;
+    align-items: flex-start;
+  }
+  .profile{
+    grid-template-columns: 1fr;
+  }
+}
