@@ -183,4 +183,42 @@ a {
   border: 1px solid var(--border);
   box-shadow: var(--shadow);
 }
-  
+  .card-title {
+     color: var(--muted); 
+     font-size: 0.9rem; 
+    }
+.card-value {
+   font-size: 1.2rem; 
+   font-weight: 800;
+   }
+   .card-grid--photos {
+  grid-template-columns: repeat
+  (auto-fit, minmax(160px, 1fr));
+}
+
+.photo-card {
+  background: white;
+  border-radius: 20px;
+  padding: 16px;
+  border: 2px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.photo-placeholder {
+  height: 120px;
+  border-radius: 12px;
+  background: #f1f5f9;
+  margin-bottom: 8px;
+}
+
+.card-subtitle {
+   color: var(--muted);
+    font-size: 0.85rem;
+   }
+
+   .site-footer {
+  text-align: center;
+  padding: 24px;
+  color: var(--muted);
+}
+
